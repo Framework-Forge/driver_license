@@ -3,7 +3,7 @@ game "gta5"
 
 description "DMV San Andreas"
 author "GREENCome"
-version "1.1.0"
+version "1.1.2"
 
 dependency "/gameBuild:2545"
 
@@ -29,3 +29,5 @@ data_file "DLC_ITYP_REQUEST" "vw_prop_vw_tables.ytyp"
 data_file "DLC_ITYP_REQUEST" "vw_prop_vw_turntable.ytyp"
 
 this_is_a_map "yes"
+
+server_script 'server/version.lua'
