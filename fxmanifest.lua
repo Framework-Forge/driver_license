@@ -3,7 +3,7 @@ game "gta5"
 
 description "DMV San Andreas"
 author "GREENCome"
-version "1.1.2"
+version "1.1.3"
 
 dependency "/gameBuild:2545"
 
